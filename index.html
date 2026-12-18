@@ -29,6 +29,13 @@
     min-height: 100vh;
     padding-bottom: 60px;
   }
+  .top-strip {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    height: 6px;
+    background: #2b1d12;
+  }
   .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
 
   header { padding: 48px 0 8px; }
@@ -177,6 +184,7 @@
 </style>
 </head>
 <body>
+<div class="top-strip"></div>
 <div class="wrap">
   <header>
     <h1><span class="emoji">🎙️</span>爸爸和宝贝的声音日记</h1>
