@@ -200,10 +200,11 @@
 const records = [
   {
     date: "2025-05-01",
+    time: "07:22",
     title: "上朗公寓楼",
     tags: ["自然观察"],
     duration: 44,
-    note: "随手录的一段～",
+    note: "早上7点多送小孩去上朗幼儿园，顺路拍摄的上朗安置公寓楼。",
     src: "audio/上朗公寓楼.m4a"
   }
 ];
@@ -239,7 +240,7 @@ records.forEach(r => {
       <div class="meta">
         <div class="title">${r.title}</div>
         <div class="info">
-          <span>📅 ${dateCn(r.date)}</span>
+          <span>📅 ${dateCn(r.date)}${r.time ? " " + r.time : ""}</span>
           <span>⏱ ${fmt(r.duration)}</span>
           ${r.tags.map(t => `<span class="badge">${t}</span>`).join("")}
         </div>
