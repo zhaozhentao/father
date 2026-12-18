@@ -226,7 +226,6 @@ const records = [
   },
   {
     date: "2025-05-01",
-    time: "07:22",
     title: "上朗公寓楼",
     duration: 44,
     note: "随手录的第一段",
@@ -317,7 +316,7 @@ records.forEach(r => {
   player.addEventListener("play", () => {
     document.querySelectorAll(".rec").forEach(c => c.classList.remove("playing"));
     el.classList.add("playing");
-    if (currentCard === el) btn.textContent = "⏸";
+    if (currentCard === el) btn.textContent = "⏸︎";
   });
   player.addEventListener("pause", () => { if (currentCard === el) btn.textContent = "▶"; });
   player.addEventListener("ended", () => { if (currentCard === el) { btn.textContent = "▶"; el.classList.remove("playing"); } });
