@@ -204,7 +204,6 @@ const records = [
     title: "上朗公寓楼",
     tags: ["自然观察"],
     duration: 44,
-    note: "早上7点多送小孩去上朗幼儿园，顺路拍摄的上朗安置公寓楼。",
     src: "audio/上朗公寓楼.m4a"
   }
 ];
@@ -246,7 +245,7 @@ records.forEach(r => {
         </div>
       </div>
     </div>
-    <div class="note">${r.note}</div>
+    ${r.note ? `<div class="note">${r.note}</div>` : ""}
     <div class="wave">${waves()}</div>
     <div class="player">
       <button class="play-btn" title="播放/暂停">▶</button>
