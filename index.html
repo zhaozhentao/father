@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#ffe6c1">
+<meta name="theme-color" content="#ff8a5c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#4a2f1d" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <title>爸爸和宝贝的声音日记</title>
 <style>
@@ -27,6 +28,13 @@
     color: var(--ink);
     min-height: 100vh;
     padding-bottom: 60px;
+  }
+  .top-strip {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    height: 6px;
+    background: var(--accent);
   }
   .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
 
@@ -176,6 +184,7 @@
 </style>
 </head>
 <body>
+<div class="top-strip"></div>
 <div class="wrap">
   <header>
     <h1><span class="emoji">🎙️</span>爸爸和宝贝的声音日记</h1>
