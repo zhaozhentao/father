@@ -186,7 +186,6 @@
     <p class="sub">那些一起咯咯笑、一起讲故事的声音，都留在这里了。</p>
     <div class="stats">
       <div class="stat"><div class="num" id="statCount">0</div><div class="label">段录音</div></div>
-      <div class="stat"><div class="num" id="statTime">0 分钟</div><div class="label">总时长</div></div>
       <div class="stat"><div class="num" id="statLatest">—</div><div class="label">最近一条</div></div>
     </div>
   </header>
@@ -202,7 +201,7 @@ const records = [
   {
     date: "2025-05-01",
     title: "上朗公寓楼",
-    tags: ["随手记录"],
+    tags: ["自然观察"],
     duration: 44,
     note: "随手录的一段～",
     src: "audio/上朗公寓楼.m4a"
@@ -220,8 +219,6 @@ const dateCn = iso => {
 
 // 顶部统计
 document.getElementById("statCount").textContent = records.length;
-const totalSec = records.reduce((sum, r) => sum + r.duration, 0);
-document.getElementById("statTime").textContent = `${Math.round(totalSec / 60)} 分钟`;
 document.getElementById("statLatest").textContent = dateCn(records[0].date).replace(/^\d+年/, "");
 
 const player = new Audio();
